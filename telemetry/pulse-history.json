@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-08",
+    "timestamp_utc": "Tue, 08 Dec 2026 14:15:01 GMT",
+    "timestamp_ist": "Tuesday, 8 December 2026 at 7:45:01 pm IST",
+    "hash": "93c3462b0c752198",
+    "status": "OPERATIONAL"
+  },
+  {
     "date": "2026-12-07",
     "timestamp_utc": "Mon, 07 Dec 2026 13:08:11 GMT",
     "timestamp_ist": "Monday, 7 December 2026 at 6:38:11 pm IST",
