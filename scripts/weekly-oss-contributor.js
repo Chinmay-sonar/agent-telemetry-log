@@ -16,13 +16,22 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 // Tracked active upstream open-source contributions authored by @Chinmay-sonar
 const ACTIVE_CONTRIBUTIONS = [
   {
-    repo: 'SolokitStudio/agent-skills',
-    prNumber: 6,
-    prUrl: 'https://github.com/SolokitStudio/agent-skills/pull/6',
-    title: 'docs: document Windsurf manual installation paths and usage',
-    issueClosed: '#5',
-    category: 'AI Agent Ecosystem',
-    date: '2026-11-18'
+    repo: 'openplimsoll/plimsoll',
+    prNumber: 69,
+    prUrl: 'https://github.com/openplimsoll/plimsoll/pull/69',
+    title: 'feat: add Copy as Markdown action for estimates',
+    issueClosed: '#50',
+    category: 'React / LLM Inference Economics',
+    date: '2026-12-09'
+  },
+  {
+    repo: 'harpreetsahota204/GT-GPU',
+    prNumber: 68,
+    prUrl: 'https://github.com/harpreetsahota204/GT-GPU/pull/68',
+    title: 'chore: add dependency-free test:coverage npm script',
+    issueClosed: '#50',
+    category: 'Three.js / Tooling & Coverage',
+    date: '2026-12-09'
   }
 ];
 
