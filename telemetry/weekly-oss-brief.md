@@ -1,6 +1,6 @@
 # 🌐 Weekly Open-Source Upstream Contribution Brief
 
-**Cycle Date:** `2026-11-25`  
+**Cycle Date:** `2026-12-09`  
 **Engineer / Contributor:** Chinmay Sonar (@Chinmay-sonar)  
 **Engine:** Autonomous Upstream Contributor v2.0
 
@@ -12,7 +12,8 @@
 
 | Repository | Pull Request | Contribution Focus | Target Issue | Status |
 | :--- | :--- | :--- | :---: | :---: |
-| [**SolokitStudio/agent-skills**](https://github.com/SolokitStudio/agent-skills) | [**#6: docs: document Windsurf manual installation paths and usage**](https://github.com/SolokitStudio/agent-skills/pull/6) | AI Agent Ecosystem | #5 | 🟢 **OPEN / UNDER REVIEW** |
+| [**openplimsoll/plimsoll**](https://github.com/openplimsoll/plimsoll) | [**#69: feat: add Copy as Markdown action for estimates**](https://github.com/openplimsoll/plimsoll/pull/69) | React / LLM Inference Economics | #50 | 🟢 **OPEN / UNDER REVIEW** |
+| [**harpreetsahota204/GT-GPU**](https://github.com/harpreetsahota204/GT-GPU) | [**#68: chore: add dependency-free test:coverage npm script**](https://github.com/harpreetsahota204/GT-GPU/pull/68) | Three.js / Tooling & Coverage | #50 | 🟢 **OPEN / UNDER REVIEW** |
 
 ---
 
@@ -20,21 +21,21 @@
 
 ### 🧠 Multi-Agent & AI Systems
 
-- [**nikhilb2/simple-invoicing-free-gst-billing-software**](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) -> [#1082: fix(frontend): the Credit / Debit Notes browser tab says "Credit Notes"](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1082)
-- [**nikhilb2/simple-invoicing-free-gst-billing-software**](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) -> [#1077: fix(backend): the SMTP mock/test helper in smtp.py formats amounts differently from the real emails](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1077)
-- [**nikhilb2/simple-invoicing-free-gst-billing-software**](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) -> [#1075: feat(frontend): sign-up form should suggest "Did you mean gmail.com?" for mistyped email domains](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1075)
+- [**tinygo-org/tinygo**](https://github.com/tinygo-org/tinygo) -> [#6962: machine: RingBuffer Put and Get race](https://github.com/tinygo-org/tinygo/issues/6962)
+- [**savagedigitalsolutions/codewrench**](https://github.com/savagedigitalsolutions/codewrench) -> [#4: Docs: Add Example MCP Server and Provider Setup Guides](https://github.com/savagedigitalsolutions/codewrench/issues/4)
+- [**snaglet-org/snaglet**](https://github.com/snaglet-org/snaglet) -> [#192: refactor(ui): co-locate ConfigField and BudgetControl styles; remove empty AgentConfigCard folder](https://github.com/snaglet-org/snaglet/issues/192)
 
 ### ⚡ TypeScript & Web Ecosystem
 
-- [**My-first-free-organization/whiskerworks-shop**](https://github.com/My-first-free-organization/whiskerworks-shop) -> [#1520: Typo and broken image on the cat harness product page](https://github.com/My-first-free-organization/whiskerworks-shop/issues/1520)
-- [**lingdojo/kana-dojo**](https://github.com/lingdojo/kana-dojo) -> [#34630: [good first issue, hacktoberfest] 🎎 Add new Video Game Quote 364 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/34630)
-- [**tranquilo-art/tranquilo-app**](https://github.com/tranquilo-art/tranquilo-app) -> [#242: Make the scripts' opt() flag helper fall back to its default when a flag has no value](https://github.com/tranquilo-art/tranquilo-app/issues/242)
+- [**lingdojo/kana-dojo**](https://github.com/lingdojo/kana-dojo) -> [#35265: [good first issue, hacktoberfest] 🐉 Add new Anime Quote 987 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35265)
+- [**hi-harness/hi-harness**](https://github.com/hi-harness/hi-harness) -> [#179: Keep the “No routing needed” badge on one line in the desktop event list](https://github.com/hi-harness/hi-harness/issues/179)
+- [**savagedigitalsolutions/codewrench**](https://github.com/savagedigitalsolutions/codewrench) -> [#5: UI: Add Keyboard Shortcut Reference Modal](https://github.com/savagedigitalsolutions/codewrench/issues/5)
 
 ### 🐍 Python & Data Tooling
 
-- [**nikhilb2/simple-invoicing-free-gst-billing-software**](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) -> [#1082: fix(frontend): the Credit / Debit Notes browser tab says "Credit Notes"](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1082)
-- [**nikhilb2/simple-invoicing-free-gst-billing-software**](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) -> [#1077: fix(backend): the SMTP mock/test helper in smtp.py formats amounts differently from the real emails](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1077)
-- [**nikhilb2/simple-invoicing-free-gst-billing-software**](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) -> [#1075: feat(frontend): sign-up form should suggest "Did you mean gmail.com?" for mistyped email domains](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1075)
+- [**purahan/ros2_lingua**](https://github.com/purahan/ros2_lingua) -> [#94: Update the default LLM models and the model names in the docs](https://github.com/purahan/ros2_lingua/issues/94)
+- [**purahan/ros2_lingua**](https://github.com/purahan/ros2_lingua) -> [#93: Remove the APIs deprecated in 0.2.0](https://github.com/purahan/ros2_lingua/issues/93)
+- [**BakaryGibba/oss-issue-radar**](https://github.com/BakaryGibba/oss-issue-radar) -> [#63: Add a starter watchlist for Rust projects](https://github.com/BakaryGibba/oss-issue-radar/issues/63)
 
 ---
 
