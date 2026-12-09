@@ -44,12 +44,49 @@ const FORBIDDEN_FILES = [
 function runCapture(cmd) {
   try {
     return execSync(cmd, { encoding: 'utf-8', maxBuffer: 10 * 1024 * 1024 }).trim();
-  } catch (err) {
+  } catch {
+    return null;
+  }
+}
+
+function getToken() {
+  return process.env.AGENT_PAT || process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
+}
+
+async function ghApiJson(endpoint) {
+  const token = getToken();
+  if (token) {
+    const res = await fetch(`https://api.github.com${endpoint}`, {
+      headers: {
+        'Authorization': `token ${token}`,
+        'Accept': 'application/vnd.github.v3+json',
+        'User-Agent': 'Chinmay-Repo-Orchestrator'
+      }
+    });
+    if (res.ok) return res.json();
+    return null;
+  }
+  const raw = runCapture(`gh api ${endpoint.replace(/^\//, '')}`);
+  if (!raw) return null;
+  try {
+    return JSON.parse(raw);
+  } catch {
     return null;
   }
 }
 
 export async function fetchAllRepositories() {
+  const token = getToken();
+  const data = await ghApiJson(token ? '/user/repos?affiliation=owner&sort=updated&per_page=100' : '/users/Chinmay-sonar/repos?sort=updated&per_page=100');
+  if (Array.isArray(data)) {
+    return data.map(r => ({
+      name: r.name,
+      isPrivate: Boolean(r.private),
+      description: r.description,
+      defaultBranchRef: { name: r.default_branch || 'main' },
+      updatedAt: r.updated_at
+    }));
+  }
   const json = runCapture('gh repo list Chinmay-sonar --limit 100 --json name,isPrivate,description,defaultBranchRef,updatedAt');
   if (!json) return [];
   try {
@@ -80,18 +117,11 @@ export async function auditSingleRepository(repo) {
   };
 
   // 1. Fetch entire repository tree in 1 API call
-  const treeJson = runCapture(`gh api repos/Chinmay-sonar/${repoName}/git/trees/${defaultBranch}?recursive=1`);
-  if (!treeJson) {
+  const treeData = await ghApiJson(`/repos/Chinmay-sonar/${repoName}/git/trees/${defaultBranch}?recursive=1`);
+  if (!treeData) {
     audit.score = 50;
     audit.grade = 'C';
     audit.notes = 'Unable to fetch tree or repository is empty';
-    return audit;
-  }
-
-  let treeData;
-  try {
-    treeData = JSON.parse(treeJson);
-  } catch {
     return audit;
   }
 
@@ -141,10 +171,9 @@ export async function auditSingleRepository(repo) {
     
     // If forbidden file or small config, inspect blob content
     if (audit.forbiddenFiles.includes(candidate.path) || candidate.path.toLowerCase().includes('.env')) {
-      const blobJson = runCapture(`gh api repos/Chinmay-sonar/${repoName}/git/blobs/${candidate.sha}`);
-      if (blobJson) {
+      const blobData = await ghApiJson(`/repos/Chinmay-sonar/${repoName}/git/blobs/${candidate.sha}`);
+      if (blobData && blobData.content) {
         try {
-          const blobData = JSON.parse(blobJson);
           const content = Buffer.from(blobData.content, 'base64').toString('utf-8');
           for (const pattern of SECRET_PATTERNS) {
             const matches = content.match(pattern.regex);

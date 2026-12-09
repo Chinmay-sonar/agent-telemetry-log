@@ -1,8 +1,8 @@
-name: Autonomous Spider-Web Sentinel
+name: Autonomous Versatility & Portfolio Sentinel
 
 on:
   schedule:
-    - cron: "15 3 * * *" # Daily at 08:45 AM IST (03:15 UTC)
+    - cron: "15 3 * * 0,3" # Weekly Wednesday (OSS Scout) & Sunday (Portfolio Audit) at 08:45 AM IST
   workflow_dispatch:
 
 permissions:
@@ -11,13 +11,14 @@ permissions:
   issues: write
 
 jobs:
-  telemetry-pulse:
+  versatility-engine:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          token: ${{ secrets.AGENT_PAT || secrets.GITHUB_TOKEN }}
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -26,15 +27,18 @@ jobs:
 
       - name: Configure Git Identity
         run: |
-          git config user.name "Chinmay Sonar"
+          git config user.name "Chinmay-sonar"
           git config user.email "chinmaysonarofficial@gmail.com"
 
-      - name: Run Telemetry & Open-Source Scout Engine
+      - name: Run Weekly OSS Scout & Portfolio Audit
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.AGENT_PAT || secrets.GITHUB_TOKEN }}
+          HAS_AGENT_PAT: ${{ secrets.AGENT_PAT != '' }}
         run: node scripts/generate-pulse.js
 
-      - name: Deliver via Pull Request Flow
+      - name: Deliver Verified Update via Pull Request
+        if: secrets.AGENT_PAT != ''
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.AGENT_PAT }}
+          AGENT_PAT: ${{ secrets.AGENT_PAT }}
         run: node scripts/deliver-pr.js
