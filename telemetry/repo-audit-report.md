@@ -1,7 +1,7 @@
 # 🛡️ GitHub Portfolio Security & Structural Audit Report
 
 **Date:** `2026-12-09`  
-**Audited Repositories:** `24`  
+**Audited Repositories:** `25`  
 **Sentinel Engine:** v2.0 (Deep Tree Inspection & Secret Detection)
 
 ---
@@ -14,6 +14,7 @@
 
 | Repository | Visibility | README | LICENSE | .gitignore | CI/CD | Hygiene Score | Grade |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| [**The-Leetcode-Problems**](https://github.com/Chinmay-sonar/The-Leetcode-Problems) | 🔒 Private | ✅ | ❌ | ❌ | ❌ | `75/100` | **B** |
 | [**GT-GPU**](https://github.com/Chinmay-sonar/GT-GPU) | 🌐 Public | ✅ | ✅ | ✅ | ✅ | `100/100` | **A+** |
 | [**plimsoll**](https://github.com/Chinmay-sonar/plimsoll) | 🌐 Public | ✅ | ✅ | ✅ | ✅ | `100/100` | **A+** |
 | [**clps-lunar-browser**](https://github.com/Chinmay-sonar/clps-lunar-browser) | 🌐 Public | ✅ | ✅ | ✅ | ✅ | `100/100` | **A+** |
@@ -31,7 +32,7 @@
 | [**The-Java-FIle**](https://github.com/Chinmay-sonar/The-Java-FIle) | 🌐 Public | ✅ | ❌ | ❌ | ❌ | `65/100` | **C** |
 | [**n8n-agent-workflows**](https://github.com/Chinmay-sonar/n8n-agent-workflows) | 🌐 Public | ✅ | ❌ | ✅ | ❌ | `85/100` | **A** |
 | [**The-Vadpadraka**](https://github.com/Chinmay-sonar/The-Vadpadraka) | 🔒 Private | ✅ | ❌ | ✅ | ❌ | `95/100` | **A+** |
-| [**Orion-Connect**](https://github.com/Chinmay-sonar/Orion-Connect) | 🌐 Public | ✅ | ❌ | ✅ | ❌ | `85/100` | **A** |
+| [**Orion-Connect**](https://github.com/Chinmay-sonar/Orion-Connect) | 🌐 Public | ✅ | ❌ | ✅ | ✅ | `90/100` | **A+** |
 | [**instagram-second-brain-agent**](https://github.com/Chinmay-sonar/instagram-second-brain-agent) | 🌐 Public | ✅ | ✅ | ✅ | ✅ | `100/100` | **A+** |
 | [**hackforge-command-system**](https://github.com/Chinmay-sonar/hackforge-command-system) | 🌐 Public | ✅ | ✅ | ✅ | ✅ | `100/100` | **A+** |
 | [**The-AMD-Developer-Hackathon-ACT-II**](https://github.com/Chinmay-sonar/The-AMD-Developer-Hackathon-ACT-II) | 🌐 Public | ✅ | ❌ | ✅ | ❌ | `85/100` | **A** |
