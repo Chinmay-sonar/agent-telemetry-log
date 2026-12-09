@@ -21,21 +21,21 @@
 
 ### 🧠 Multi-Agent & AI Systems
 
-- [**tinygo-org/tinygo**](https://github.com/tinygo-org/tinygo) -> [#6962: machine: RingBuffer Put and Get race](https://github.com/tinygo-org/tinygo/issues/6962)
-- [**savagedigitalsolutions/codewrench**](https://github.com/savagedigitalsolutions/codewrench) -> [#4: Docs: Add Example MCP Server and Provider Setup Guides](https://github.com/savagedigitalsolutions/codewrench/issues/4)
-- [**snaglet-org/snaglet**](https://github.com/snaglet-org/snaglet) -> [#192: refactor(ui): co-locate ConfigField and BudgetControl styles; remove empty AgentConfigCard folder](https://github.com/snaglet-org/snaglet/issues/192)
+- [**nikhilb2/simple-invoicing-free-gst-billing-software**](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) -> [#1649: fix(frontend): on a serial-numbered return line the credit note hint asks for a quantity you can't type](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1649)
+- [**nikhilb2/simple-invoicing-free-gst-billing-software**](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) -> [#1648: fix(frontend): after saving the business profile, nothing leads to the first invoice](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1648)
+- [**srpadmanabhuni/agentest**](https://github.com/srpadmanabhuni/agentest) -> [#713: Add an adapter example for Microsoft Agent Framework: a recorded run imported into agentest (offline)](https://github.com/srpadmanabhuni/agentest/issues/713)
 
 ### ⚡ TypeScript & Web Ecosystem
 
-- [**lingdojo/kana-dojo**](https://github.com/lingdojo/kana-dojo) -> [#35265: [good first issue, hacktoberfest] 🐉 Add new Anime Quote 987 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35265)
-- [**hi-harness/hi-harness**](https://github.com/hi-harness/hi-harness) -> [#179: Keep the “No routing needed” badge on one line in the desktop event list](https://github.com/hi-harness/hi-harness/issues/179)
-- [**savagedigitalsolutions/codewrench**](https://github.com/savagedigitalsolutions/codewrench) -> [#5: UI: Add Keyboard Shortcut Reference Modal](https://github.com/savagedigitalsolutions/codewrench/issues/5)
+- [**stanisic-dev/market-terminal**](https://github.com/stanisic-dev/market-terminal) -> [#3: Re-record the BTC sample during a volatile hour](https://github.com/stanisic-dev/market-terminal/issues/3)
+- [**lingdojo/kana-dojo**](https://github.com/lingdojo/kana-dojo) -> [#35287: [good first issue, hacktoberfest] 🐙 Add new Theme: Gingko Avenue (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35287)
+- [**VUILabsAI/Luna-Translator**](https://github.com/VUILabsAI/Luna-Translator) -> [#46: Add an offline / local-model provider adapter (Whisper + local LLM + Kokoro/Piper TTS)](https://github.com/VUILabsAI/Luna-Translator/issues/46)
 
 ### 🐍 Python & Data Tooling
 
-- [**purahan/ros2_lingua**](https://github.com/purahan/ros2_lingua) -> [#94: Update the default LLM models and the model names in the docs](https://github.com/purahan/ros2_lingua/issues/94)
-- [**purahan/ros2_lingua**](https://github.com/purahan/ros2_lingua) -> [#93: Remove the APIs deprecated in 0.2.0](https://github.com/purahan/ros2_lingua/issues/93)
-- [**BakaryGibba/oss-issue-radar**](https://github.com/BakaryGibba/oss-issue-radar) -> [#63: Add a starter watchlist for Rust projects](https://github.com/BakaryGibba/oss-issue-radar/issues/63)
+- [**nikhilb2/simple-invoicing-free-gst-billing-software**](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) -> [#1649: fix(frontend): on a serial-numbered return line the credit note hint asks for a quantity you can't type](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1649)
+- [**nikhilb2/simple-invoicing-free-gst-billing-software**](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) -> [#1648: fix(frontend): after saving the business profile, nothing leads to the first invoice](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1648)
+- [**anonghosty/looking-glass**](https://github.com/anonghosty/looking-glass) -> [#4: Add a spelling check for the documentation (codespell)](https://github.com/anonghosty/looking-glass/issues/4)
 
 ---
 
