@@ -32,12 +32,11 @@ jobs:
 
       - name: Run Weekly OSS Scout & Portfolio Audit
         env:
+          AGENT_PAT: ${{ secrets.AGENT_PAT }}
           GITHUB_TOKEN: ${{ secrets.AGENT_PAT || secrets.GITHUB_TOKEN }}
-          HAS_AGENT_PAT: ${{ secrets.AGENT_PAT != '' }}
         run: node scripts/generate-pulse.js
 
       - name: Deliver Verified Update via Pull Request
-        if: secrets.AGENT_PAT != ''
         env:
           GH_TOKEN: ${{ secrets.AGENT_PAT }}
           AGENT_PAT: ${{ secrets.AGENT_PAT }}
