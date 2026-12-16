@@ -1,6 +1,6 @@
 # 🌐 Weekly Open-Source Upstream Contribution Brief
 
-**Cycle Date:** `2026-12-09`  
+**Cycle Date:** `2026-12-16`  
 **Engineer / Contributor:** Chinmay Sonar (@Chinmay-sonar)  
 **Engine:** Autonomous Upstream Contributor v2.0
 
@@ -21,21 +21,21 @@
 
 ### 🧠 Multi-Agent & AI Systems
 
-- [**nikhilb2/simple-invoicing-free-gst-billing-software**](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) -> [#1649: fix(frontend): on a serial-numbered return line the credit note hint asks for a quantity you can't type](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1649)
-- [**nikhilb2/simple-invoicing-free-gst-billing-software**](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) -> [#1648: fix(frontend): after saving the business profile, nothing leads to the first invoice](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1648)
-- [**srpadmanabhuni/agentest**](https://github.com/srpadmanabhuni/agentest) -> [#713: Add an adapter example for Microsoft Agent Framework: a recorded run imported into agentest (offline)](https://github.com/srpadmanabhuni/agentest/issues/713)
+- [**jumi-games/Jimmy-for-fun**](https://github.com/jumi-games/Jimmy-for-fun) -> [#5: 公益：流浪動物領養開放資料查詢原型](https://github.com/jumi-games/Jimmy-for-fun/issues/5)
+- [**jumi-games/Jimmy-for-fun**](https://github.com/jumi-games/Jimmy-for-fun) -> [#4: 素材：像素焗米 sprite 補走路幀](https://github.com/jumi-games/Jimmy-for-fun/issues/4)
+- [**jumi-games/Jimmy-for-fun**](https://github.com/jumi-games/Jimmy-for-fun) -> [#3: 文件：developers 頁加 MCP 工具範例](https://github.com/jumi-games/Jimmy-for-fun/issues/3)
 
 ### ⚡ TypeScript & Web Ecosystem
 
-- [**stanisic-dev/market-terminal**](https://github.com/stanisic-dev/market-terminal) -> [#3: Re-record the BTC sample during a volatile hour](https://github.com/stanisic-dev/market-terminal/issues/3)
-- [**lingdojo/kana-dojo**](https://github.com/lingdojo/kana-dojo) -> [#35287: [good first issue, hacktoberfest] 🐙 Add new Theme: Gingko Avenue (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35287)
-- [**VUILabsAI/Luna-Translator**](https://github.com/VUILabsAI/Luna-Translator) -> [#46: Add an offline / local-model provider adapter (Whisper + local LLM + Kokoro/Piper TTS)](https://github.com/VUILabsAI/Luna-Translator/issues/46)
+- [**necoz-oss/changelog-bot**](https://github.com/necoz-oss/changelog-bot) -> [#479: test(eval): cover Markdown fence variants](https://github.com/necoz-oss/changelog-bot/issues/479)
+- [**necoz-oss/changelog-bot**](https://github.com/necoz-oss/changelog-bot) -> [#478: fix(eval): verify PR source link repository](https://github.com/necoz-oss/changelog-bot/issues/478)
+- [**necoz-oss/changelog-bot**](https://github.com/necoz-oss/changelog-bot) -> [#477: test(eval): validate real-repo fixture references](https://github.com/necoz-oss/changelog-bot/issues/477)
 
 ### 🐍 Python & Data Tooling
 
-- [**nikhilb2/simple-invoicing-free-gst-billing-software**](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) -> [#1649: fix(frontend): on a serial-numbered return line the credit note hint asks for a quantity you can't type](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1649)
-- [**nikhilb2/simple-invoicing-free-gst-billing-software**](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) -> [#1648: fix(frontend): after saving the business profile, nothing leads to the first invoice](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1648)
-- [**anonghosty/looking-glass**](https://github.com/anonghosty/looking-glass) -> [#4: Add a spelling check for the documentation (codespell)](https://github.com/anonghosty/looking-glass/issues/4)
+- [**division-labs/edu-oss**](https://github.com/division-labs/edu-oss) -> [#58: [Good First Issue] Document new OpenMetadata Schema/Profiler/Lineage tabs & contributor checklist in WALKTHROUGH.md and CONTRIBUTING.md](https://github.com/division-labs/edu-oss/issues/58)
+- [**division-labs/edu-oss**](https://github.com/division-labs/edu-oss) -> [#57: [Good First Issue] Add strict return type annotations and docstrings to Dagster sensors in definitions.py](https://github.com/division-labs/edu-oss/issues/57)
+- [**division-labs/edu-oss**](https://github.com/division-labs/edu-oss) -> [#56: [Good First Issue] Sync column descriptions from column_governance_catalog.yaml into remaining dbt schema.yml files](https://github.com/division-labs/edu-oss/issues/56)
 
 ---
 
