@@ -1,6 +1,6 @@
 # 🌐 Weekly Open-Source Upstream Contribution Brief
 
-**Cycle Date:** `2026-12-16`  
+**Cycle Date:** `2026-12-23`  
 **Engineer / Contributor:** Chinmay Sonar (@Chinmay-sonar)  
 **Engine:** Autonomous Upstream Contributor v2.0
 
@@ -21,21 +21,21 @@
 
 ### 🧠 Multi-Agent & AI Systems
 
-- [**jumi-games/Jimmy-for-fun**](https://github.com/jumi-games/Jimmy-for-fun) -> [#5: 公益：流浪動物領養開放資料查詢原型](https://github.com/jumi-games/Jimmy-for-fun/issues/5)
-- [**jumi-games/Jimmy-for-fun**](https://github.com/jumi-games/Jimmy-for-fun) -> [#4: 素材：像素焗米 sprite 補走路幀](https://github.com/jumi-games/Jimmy-for-fun/issues/4)
-- [**jumi-games/Jimmy-for-fun**](https://github.com/jumi-games/Jimmy-for-fun) -> [#3: 文件：developers 頁加 MCP 工具範例](https://github.com/jumi-games/Jimmy-for-fun/issues/3)
+- [**elixpo/crumb.elixpo**](https://github.com/elixpo/crumb.elixpo) -> [#643: Skill: incident-postmortem](https://github.com/elixpo/crumb.elixpo/issues/643)
+- [**elixpo/crumb.elixpo**](https://github.com/elixpo/crumb.elixpo) -> [#640: Skill: cli-ux-review](https://github.com/elixpo/crumb.elixpo/issues/640)
+- [**elixpo/crumb.elixpo**](https://github.com/elixpo/crumb.elixpo) -> [#639: Skill: shell-script-hardening](https://github.com/elixpo/crumb.elixpo/issues/639)
 
 ### ⚡ TypeScript & Web Ecosystem
 
-- [**necoz-oss/changelog-bot**](https://github.com/necoz-oss/changelog-bot) -> [#479: test(eval): cover Markdown fence variants](https://github.com/necoz-oss/changelog-bot/issues/479)
-- [**necoz-oss/changelog-bot**](https://github.com/necoz-oss/changelog-bot) -> [#478: fix(eval): verify PR source link repository](https://github.com/necoz-oss/changelog-bot/issues/478)
-- [**necoz-oss/changelog-bot**](https://github.com/necoz-oss/changelog-bot) -> [#477: test(eval): validate real-repo fixture references](https://github.com/necoz-oss/changelog-bot/issues/477)
+- [**cryptuon/switchboard**](https://github.com/cryptuon/switchboard) -> [#86: Record source, observation and dequeue timestamps on streaming state updates](https://github.com/cryptuon/switchboard/issues/86)
+- [**cryptuon/switchboard**](https://github.com/cryptuon/switchboard) -> [#82: Reject mismatched chain IDs and oversized block hashes in verify_state](https://github.com/cryptuon/switchboard/issues/82)
+- [**owieth/turborepo-example**](https://github.com/owieth/turborepo-example) -> [#640: docs: correct outdated instructions and sidebar order](https://github.com/owieth/turborepo-example/issues/640)
 
 ### 🐍 Python & Data Tooling
 
-- [**division-labs/edu-oss**](https://github.com/division-labs/edu-oss) -> [#58: [Good First Issue] Document new OpenMetadata Schema/Profiler/Lineage tabs & contributor checklist in WALKTHROUGH.md and CONTRIBUTING.md](https://github.com/division-labs/edu-oss/issues/58)
-- [**division-labs/edu-oss**](https://github.com/division-labs/edu-oss) -> [#57: [Good First Issue] Add strict return type annotations and docstrings to Dagster sensors in definitions.py](https://github.com/division-labs/edu-oss/issues/57)
-- [**division-labs/edu-oss**](https://github.com/division-labs/edu-oss) -> [#56: [Good First Issue] Sync column descriptions from column_governance_catalog.yaml into remaining dbt schema.yml files](https://github.com/division-labs/edu-oss/issues/56)
+- [**cryptuon/tesseract**](https://github.com/cryptuon/tesseract) -> [#99: Update AGENTS.md and CLAUDE.md for Vyper 0.4 syntax and test tooling](https://github.com/cryptuon/tesseract/issues/99)
+- [**cryptuon/tesseract**](https://github.com/cryptuon/tesseract) -> [#92: Document the OIF solver interfaces and pin a target revision for Tesseract](https://github.com/cryptuon/tesseract/issues/92)
+- [**cryptuon/tesseract**](https://github.com/cryptuon/tesseract) -> [#91: Document how single transactions expire, fail and become refundable](https://github.com/cryptuon/tesseract/issues/91)
 
 ---
 
