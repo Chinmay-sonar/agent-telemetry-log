@@ -1,7 +1,7 @@
 # 🛡️ GitHub Portfolio Security & Structural Audit Report
 
-**Date:** `2026-12-20`  
-**Audited Repositories:** `25`  
+**Date:** `2026-12-27`  
+**Audited Repositories:** `27`  
 **Sentinel Engine:** v2.0 (Deep Tree Inspection & Secret Detection)
 
 ---
@@ -14,6 +14,8 @@
 
 | Repository | Visibility | README | LICENSE | .gitignore | CI/CD | Hygiene Score | Grade |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| [**Reverse-Engineering-**](https://github.com/Chinmay-sonar/Reverse-Engineering-) | 🌐 Public | ✅ | ✅ | ✅ | ✅ | `100/100` | **A+** |
+| [**The-Testing-Repo**](https://github.com/Chinmay-sonar/The-Testing-Repo) | 🔒 Private | ✅ | ❌ | ✅ | ❌ | `90/100` | **A+** |
 | [**The-Leetcode-Problems**](https://github.com/Chinmay-sonar/The-Leetcode-Problems) | 🔒 Private | ✅ | ❌ | ❌ | ❌ | `75/100` | **B** |
 | [**GT-GPU**](https://github.com/Chinmay-sonar/GT-GPU) | 🌐 Public | ✅ | ✅ | ✅ | ✅ | `100/100` | **A+** |
 | [**plimsoll**](https://github.com/Chinmay-sonar/plimsoll) | 🌐 Public | ✅ | ✅ | ✅ | ✅ | `100/100` | **A+** |
