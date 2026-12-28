@@ -28,6 +28,22 @@ export async function fetchGrowthAndPRState(token) {
         totalPullRequestContributions
         totalPullRequestReviewContributions
       }
+      issues(first: 100, orderBy: { field: CREATED_AT, direction: DESC }) {
+        totalCount
+        nodes {
+          number
+          title
+          url
+          state
+          createdAt
+          repository {
+            nameWithOwner
+            isPrivate
+            stargazerCount
+            owner { login }
+          }
+        }
+      }
       pullRequests(first: 100, orderBy: { field: UPDATED_AT, direction: DESC }) {
         totalCount
         nodes {
@@ -81,7 +97,13 @@ export async function fetchGrowthAndPRState(token) {
 
   const u = payload.data.user;
   const allPrs = u.pullRequests.nodes || [];
+  const allIssues = u.issues.nodes || [];
   const externalPrs = allPrs.filter(pr => pr.repository.owner.login.toLowerCase() !== LOGIN.toLowerCase());
+  const externalIssues = allIssues.filter(i => i.repository.owner.login.toLowerCase() !== LOGIN.toLowerCase());
+  const cutoff30d = now.getTime() - 30 * 24 * 60 * 60 * 1000;
+  const externalPrs30d = externalPrs.filter(pr => new Date(pr.createdAt).getTime() >= cutoff30d);
+  const externalMerged30d = externalPrs.filter(pr => pr.merged && pr.mergedAt && new Date(pr.mergedAt).getTime() >= cutoff30d);
+  const externalIssues30d = externalIssues.filter(i => new Date(i.createdAt).getTime() >= cutoff30d);
   const externalMerged = externalPrs.filter(pr => pr.merged);
   const externalOpen = externalPrs.filter(pr => pr.state === 'OPEN');
   const externalClosedUnmerged = externalPrs.filter(pr => pr.state === 'CLOSED' && !pr.merged);
@@ -92,8 +114,8 @@ export async function fetchGrowthAndPRState(token) {
   const resolvedExternal = externalMerged.length + externalClosedUnmerged.length;
   const mergeRatePct = resolvedExternal > 0 ? Math.round((externalMerged.length / resolvedExternal) * 100) : null;
 
-  const uniqueExternalRepos = [...new Set(externalPrs.map(pr => pr.repository.nameWithOwner))];
-  const uniqueExternalOrgs = [...new Set(externalPrs.map(pr => pr.repository.owner.login))];
+  const uniqueExternalRepos = [...new Set([...externalPrs, ...externalIssues].map(x => x.repository.nameWithOwner))];
+  const uniqueExternalOrgs = [...new Set([...externalPrs, ...externalIssues].map(x => x.repository.owner.login))];
 
   const actionQueue = externalOpen.map(pr => {
     const ciState = pr.commits?.nodes?.[0]?.commit?.statusCheckRollup?.state || 'NONE';
@@ -132,10 +154,24 @@ export async function fetchGrowthAndPRState(token) {
       open: externalOpen.length,
       closedUnmerged: externalClosedUnmerged.length,
       mergeRatePct,
+      issuesTotal: externalIssues.length,
+      issuesOpen: externalIssues.filter(i => i.state === 'OPEN').length,
+      prs30d: externalPrs30d.length,
+      merged30d: externalMerged30d.length,
+      issues30d: externalIssues30d.length,
       uniqueRepos: uniqueExternalRepos.length,
       uniqueOrgs: uniqueExternalOrgs.length,
       orgs: uniqueExternalOrgs
     },
+    externalIssues: externalIssues.slice(0, 20).map(i => ({
+      repo: i.repository.nameWithOwner,
+      number: i.number,
+      title: i.title,
+      url: i.url,
+      state: i.state,
+      createdAt: (i.createdAt || '').slice(0, 10),
+      stars: i.repository.stargazerCount
+    })),
     externalMerged: externalMerged.map(pr => ({
       repo: pr.repository.nameWithOwner,
       number: pr.number,

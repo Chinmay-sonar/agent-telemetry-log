@@ -6,11 +6,11 @@
     "totalForks": 1,
     "externalMerged": 1,
     "externalOpen": 2,
+    "externalIssuesTotal": 1,
     "externalMergeRatePct": 100,
     "externalOrgs": 2,
-    "last30dCommits": 56,
-    "last30dIssues": 4,
-    "last30dPRs": 14,
-    "last30dReviews": 10
+    "externalPrs30d": 3,
+    "externalMerged30d": 1,
+    "externalIssues30d": 1
   }
 ]

@@ -2,21 +2,22 @@
 
 **Updated:** `2026-12-28`  
 **Profile:** [@Chinmay-sonar](https://github.com/Chinmay-sonar)  
-**Mode:** Quality-First Daily Intelligence *(zero self-PR spam; `Chinmay-sonar` profile repo untouched)*
+**Mode:** 100% EXTERNAL-ONLY GSoC Scorecard *(personal `Chinmay-sonar/*` repos excluded from PR/Issue counts; `Chinmay-sonar` profile repo untouched)*
 
 ---
 
-## 📈 Live Growth & GSoC Scorecard
+## 📈 Live External-Only Growth & GSoC Scorecard
 
-| Metric | Current | Δ vs Previous | Target (GSoC Ready) |
+| Metric (EXTERNAL REPOS ONLY) | Current | Δ vs Previous | Target (GSoC Ready) |
 | :--- | :---: | :---: | :---: |
 | **Followers** | `1` | `—` | `50+` organic OSS peers |
 | **Public Repo Stars** | `7` | `—` | `25+` |
 | **External Merged PRs** | `1` | `—` | `10+` substantive PRs |
-| **External Open PRs** | `2` | `—` | Keep active & responsive |
+| **External Open PRs** | `2` | `—` | Active & responsive |
+| **External Issues Filed** | `1` | `—` | Real repro bug reports |
 | **External PR Merge Rate** | `100%` | `—` | `>= 75%` |
 | **External Orgs Reached** | `2` | `—` | `3+` GSoC orgs |
-| **30d Issues / PRs / Reviews** | `4 / 14 / 10` | — | Balanced 4-way graph |
+| **External 30d (Issues / PRs / Merged)** | `1 / 3 / 1` | — | Zero personal-repo inflation |
 
 ---
 
@@ -34,6 +35,14 @@
 | Repository | PR | Merged Date | Repo Stars |
 | :--- | :--- | :---: | :---: |
 | **openplimsoll/plimsoll** | [#69: feat: add Copy as Markdown action for estimates](https://github.com/openplimsoll/plimsoll/pull/69) | `2026-12-10` | ★1 |
+
+---
+
+## 🐞 External Issues Filed (Outside @Chinmay-sonar)
+
+| Repository | Issue | State | Filed | Repo Stars |
+| :--- | :--- | :---: | :---: | :---: |
+| **openplimsoll/plimsoll** | [#135: /api/affordable recomputes full catalogue, frontierAPI, and crossCheck for every model (~2.0s median locally)](https://github.com/openplimsoll/plimsoll/issues/135) | `OPEN` | `2026-12-28` | ★1 |
 
 ---
 

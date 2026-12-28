@@ -43,12 +43,12 @@ export function writeGSoCDashboard(state, scoutResults) {
     totalForks: state.totalForks,
     externalMerged: state.externalStats.merged,
     externalOpen: state.externalStats.open,
+    externalIssuesTotal: state.externalStats.issuesTotal,
     externalMergeRatePct: state.externalStats.mergeRatePct,
     externalOrgs: state.externalStats.uniqueOrgs,
-    last30dCommits: state.last30d.totalCommitContributions,
-    last30dIssues: state.last30d.totalIssueContributions,
-    last30dPRs: state.last30d.totalPullRequestContributions,
-    last30dReviews: state.last30d.totalPullRequestReviewContributions
+    externalPrs30d: state.externalStats.prs30d,
+    externalMerged30d: state.externalStats.merged30d,
+    externalIssues30d: state.externalStats.issues30d
   };
 
   history = history.filter(h => h.date !== state.date);
@@ -59,19 +59,20 @@ export function writeGSoCDashboard(state, scoutResults) {
   let md = `# 🎯 GSoC Readiness & Open-Source Growth Command Center\n\n`;
   md += `**Updated:** \`${state.date}\`  \n`;
   md += `**Profile:** [@Chinmay-sonar](https://github.com/Chinmay-sonar)  \n`;
-  md += `**Mode:** Quality-First Daily Intelligence *(zero self-PR spam; \`Chinmay-sonar\` profile repo untouched)*\n\n`;
+  md += `**Mode:** 100% EXTERNAL-ONLY GSoC Scorecard *(personal \`Chinmay-sonar/*\` repos excluded from PR/Issue counts; \`Chinmay-sonar\` profile repo untouched)*\n\n`;
   md += `---\n\n`;
 
-  md += `## 📈 Live Growth & GSoC Scorecard\n\n`;
-  md += `| Metric | Current | Δ vs Previous | Target (GSoC Ready) |\n`;
+  md += `## 📈 Live External-Only Growth & GSoC Scorecard\n\n`;
+  md += `| Metric (EXTERNAL REPOS ONLY) | Current | Δ vs Previous | Target (GSoC Ready) |\n`;
   md += `| :--- | :---: | :---: | :---: |\n`;
   md += `| **Followers** | \`${state.followers}\` | \`${fmtDelta(state.followers, previous?.followers)}\` | \`50+\` organic OSS peers |\n`;
   md += `| **Public Repo Stars** | \`${state.totalStars}\` | \`${fmtDelta(state.totalStars, previous?.totalStars)}\` | \`25+\` |\n`;
   md += `| **External Merged PRs** | \`${state.externalStats.merged}\` | \`${fmtDelta(state.externalStats.merged, previous?.externalMerged)}\` | \`10+\` substantive PRs |\n`;
-  md += `| **External Open PRs** | \`${state.externalStats.open}\` | \`${fmtDelta(state.externalStats.open, previous?.externalOpen)}\` | Keep active & responsive |\n`;
+  md += `| **External Open PRs** | \`${state.externalStats.open}\` | \`${fmtDelta(state.externalStats.open, previous?.externalOpen)}\` | Active & responsive |\n`;
+  md += `| **External Issues Filed** | \`${state.externalStats.issuesTotal}\` | \`${fmtDelta(state.externalStats.issuesTotal, previous?.externalIssuesTotal)}\` | Real repro bug reports |\n`;
   md += `| **External PR Merge Rate** | \`${state.externalStats.mergeRatePct != null ? state.externalStats.mergeRatePct + '%' : 'N/A'}\` | \`${fmtDelta(state.externalStats.mergeRatePct, previous?.externalMergeRatePct)}\` | \`>= 75%\` |\n`;
   md += `| **External Orgs Reached** | \`${state.externalStats.uniqueOrgs}\` | \`${fmtDelta(state.externalStats.uniqueOrgs, previous?.externalOrgs)}\` | \`3+\` GSoC orgs |\n`;
-  md += `| **30d Issues / PRs / Reviews** | \`${state.last30d.totalIssueContributions} / ${state.last30d.totalPullRequestContributions} / ${state.last30d.totalPullRequestReviewContributions}\` | — | Balanced 4-way graph |\n\n`;
+  md += `| **External 30d (Issues / PRs / Merged)** | \`${state.externalStats.issues30d} / ${state.externalStats.prs30d} / ${state.externalStats.merged30d}\` | — | Zero personal-repo inflation |\n\n`;
 
   md += `---\n\n`;
   md += `## 🚦 Open External PR Follow-Up Queue\n\n`;
@@ -96,6 +97,19 @@ export function writeGSoCDashboard(state, scoutResults) {
     md += `| :--- | :--- | :---: | :---: |\n`;
     for (const pr of state.externalMerged) {
       md += `| **${pr.repo}** | [#${pr.number}: ${pr.title}](${pr.url}) | \`${pr.mergedAt}\` | ★${pr.stars} |\n`;
+    }
+    md += `\n`;
+  }
+
+  md += `---\n\n`;
+  md += `## 🐞 External Issues Filed (Outside @Chinmay-sonar)\n\n`;
+  if (!state.externalIssues || state.externalIssues.length === 0) {
+    md += `*No external issues filed yet — report verified, reproducible bugs in external orgs!*\n\n`;
+  } else {
+    md += `| Repository | Issue | State | Filed | Repo Stars |\n`;
+    md += `| :--- | :--- | :---: | :---: | :---: |\n`;
+    for (const iss of state.externalIssues) {
+      md += `| **${iss.repo}** | [#${iss.number}: ${iss.title.replace(/\|/g, '-')}](${iss.url}) | \`${iss.state}\` | \`${iss.createdAt}\` | ★${iss.stars} |\n`;
     }
     md += `\n`;
   }
