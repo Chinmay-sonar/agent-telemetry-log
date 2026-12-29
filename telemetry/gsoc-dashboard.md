@@ -1,6 +1,6 @@
 # 🎯 GSoC Readiness & Open-Source Growth Command Center
 
-**Updated:** `2026-12-28`  
+**Updated:** `2026-12-29`  
 **Profile:** [@Chinmay-sonar](https://github.com/Chinmay-sonar)  
 **Mode:** 100% EXTERNAL-ONLY GSoC Scorecard *(personal `Chinmay-sonar/*` repos excluded from PR/Issue counts; `Chinmay-sonar` profile repo untouched)*
 
@@ -10,13 +10,13 @@
 
 | Metric (EXTERNAL REPOS ONLY) | Current | Δ vs Previous | Target (GSoC Ready) |
 | :--- | :---: | :---: | :---: |
-| **Followers** | `1` | `—` | `50+` organic OSS peers |
-| **Public Repo Stars** | `7` | `—` | `25+` |
-| **External Merged PRs** | `1` | `—` | `10+` substantive PRs |
-| **External Open PRs** | `2` | `—` | Active & responsive |
-| **External Issues Filed** | `1` | `—` | Real repro bug reports |
-| **External PR Merge Rate** | `100%` | `—` | `>= 75%` |
-| **External Orgs Reached** | `2` | `—` | `3+` GSoC orgs |
+| **Followers** | `1` | `0` | `50+` organic OSS peers |
+| **Public Repo Stars** | `7` | `0` | `25+` |
+| **External Merged PRs** | `1` | `0` | `10+` substantive PRs |
+| **External Open PRs** | `2` | `0` | Active & responsive |
+| **External Issues Filed** | `1` | `0` | Real repro bug reports |
+| **External PR Merge Rate** | `100%` | `0` | `>= 75%` |
+| **External Orgs Reached** | `2` | `0` | `3+` GSoC orgs |
 | **External 30d (Issues / PRs / Merged)** | `1 / 3 / 1` | — | Zero personal-repo inflation |
 
 ---
@@ -26,7 +26,7 @@
 | Repository | PR | CI | Review | Age | Flags |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **openplimsoll/plimsoll** (★1) | [#134: perf(api): speed up /api/compare with slim path + per-request cache and add offset pagination](https://github.com/openplimsoll/plimsoll/pull/134) | `SUCCESS` | `PENDING` | 0d | ✅ Healthy |
-| **harpreetsahota204/GT-GPU** (★3) | [#68: chore: add dependency-free test:coverage npm script](https://github.com/harpreetsahota204/GT-GPU/pull/68) | `NONE` | `PENDING` | 19d | `STALE_19D` |
+| **harpreetsahota204/GT-GPU** (★3) | [#68: chore: add dependency-free test:coverage npm script](https://github.com/harpreetsahota204/GT-GPU/pull/68) | `NONE` | `PENDING` | 20d | `STALE_20D` |
 
 ---
 
@@ -70,16 +70,16 @@
 
 | Score | Issue | Labels | Comments | Updated |
 | :---: | :--- | :--- | :---: | :---: |
-| **45** | [processing/p5.js-website#1695: "Responding to Inputs" tutorial update to use v2](https://github.com/processing/p5.js-website/issues/1695) | `Bug` `Help Wanted` | 6 | `2026-12-27` |
-| **40** | [processing/p5.js-web-editor#4507: Infinite loop detection does not reset the editor's playing state](https://github.com/processing/p5.js-web-editor/issues/4507) | `Bug` `Awaiting Maintainer Approval` | 1 | `2026-12-28` |
+| **40** | [processing/p5.js-web-editor#4509: Replace All applies an earlier replacement after switching files](https://github.com/processing/p5.js-web-editor/issues/4509) | `Bug` `Awaiting Maintainer Approval` | 1 | `2026-12-28` |
+| **35** | [processing/p5.js#8103: [p5.js 2.0 Bug Report]: textToContours() results are browser dependent](https://github.com/processing/p5.js/issues/8103) | `Area:Typography` `Help Wanted` `p5.js 2.0+` | 14 | `2026-12-28` |
 
 ### oppia — GSoC Org (EdTech / TS / Python / Android)
 > **Policy:** Check issue approval & avoid claimed issues
 
 | Score | Issue | Labels | Comments | Updated |
 | :---: | :--- | :--- | :---: | :---: |
-| **45** | [oppia/oppia#28664: [BUG]: Saving an empty or whitespace only card name in the exploration editor shows the generic "An error has occurred" popup](https://github.com/oppia/oppia/issues/28664) | `triage needed` `bug` | 3 | `2026-12-28` |
-| **40** | [oppia/oppia#28666: [BUG]: Item Selection interaction accepts and saves a non integer value (e.g. 0.5) for the number of selections](https://github.com/oppia/oppia/issues/28666) | `triage needed` `bug` | 5 | `2026-12-28` |
+| **50** | [oppia/oppia-android#5169: [BUG]: Fix all Android lint failures.](https://github.com/oppia/oppia-android/issues/5169) | `good first issue` `Impact: Low` `bug` `Work: Low` | 42 | `2026-12-29` |
+| **40** | [oppia/oppia#27727: [BUG]: Screen Reader Announces "Blank" Before Options In Preferred Site/Audio Language Menus](https://github.com/oppia/oppia/issues/27727) | `bug` `a11y` | 7 | `2026-12-29` |
 
 ### zulip — GSoC Org (Python / TS / Real-time Chat)
 > **Policy:** Follow Zulip commit/test guidelines & AI disclosure
@@ -87,7 +87,7 @@
 | Score | Issue | Labels | Comments | Updated |
 | :---: | :--- | :--- | :---: | :---: |
 | **45** | [zulip/zulip#41093: HEIC images distorted due to upstream bug in libde265](https://github.com/zulip/zulip/issues/41093) | `bug` `area: message feed (embeds)` | 3 | `2026-12-26` |
-| **30** | [zulip/zulip-terminal#1734: Text inside < > disappears from polls in Zulip Terminal](https://github.com/zulip/zulip-terminal/issues/1734) | `bug` `area: message rendering` `area: widgets` | 3 | `2026-12-26` |
+| **40** | [zulip/zulip-terminal#1728: Messages filling length of screen can look complete](https://github.com/zulip/zulip-terminal/issues/1728) | `bug` | 1 | `2026-12-20` |
 
 ### astropy — GSoC Org / OpenAstronomy (Space / Python)
 > **Policy:** HUMAN-ONLY OWNERSHIP: AI policy requires full human engagement & disclosure
@@ -95,7 +95,7 @@
 | Score | Issue | Labels | Comments | Updated |
 | :---: | :--- | :--- | :---: | :---: |
 | **55** | [astropy/astropy#20867: Fix HCOMPRESS with multi-threading](https://github.com/astropy/astropy/issues/20867) | `Upstream Action Required` `io.fits` `Bug` `multi-threading` | 1 | `2026-12-28` |
-| **50** | [astropy/astropy#21177: io.ascii: MRT tables read back as other numbers, because the values aren't at the bytes in the header](https://github.com/astropy/astropy/issues/21177) | `io.ascii` `Bug` | 0 | `2026-12-28` |
+| **50** | [astropy/astropy#21156: Time and TimeDelta ignore the unit of a Quantity if any value is masked](https://github.com/astropy/astropy/issues/21156) | `units` `Bug` | 0 | `2026-12-24` |
 
 ### sunpy — GSoC Org / OpenAstronomy (Solar Physics / Python)
 > **Policy:** Follow OpenAstronomy scientific review standards
@@ -110,16 +110,16 @@
 
 | Score | Issue | Labels | Comments | Updated |
 | :---: | :--- | :--- | :---: | :---: |
-| **50** | [meshery/meshery.io#3619: [Bug] Replace invalid background-color: none with transparent in SCSS](https://github.com/meshery/meshery.io/issues/3619) | `kind/bug` `good first issue` `area/website` | 4 | `2026-12-28` |
-| **50** | [meshery/meshery.io#3628: [Blog] Show More Results skips newly loaded posts in keyboard navigation](https://github.com/meshery/meshery.io/issues/3628) | `kind/bug` `help wanted` `language/javascript` `area/ux` | 3 | `2026-12-28` |
+| **45** | [meshery/meshery.io#3628: [Blog] Show More Results skips newly loaded posts in keyboard navigation](https://github.com/meshery/meshery.io/issues/3628) | `kind/bug` `help wanted` `language/javascript` `area/ux` | 4 | `2026-12-28` |
+| **35** | [meshery/meshery#14038: [mesheryctl] add e2e tests for model command](https://github.com/meshery/meshery/issues/14038) | `kind/enhancement` `help wanted` `component/mesheryctl` `language/go` | 14 | `2026-12-29` |
 
 ### OWASP — GSoC Org (Security / AI Agentic Safety)
 > **Policy:** Verify acceptance criteria & local checks
 
 | Score | Issue | Labels | Comments | Updated |
 | :---: | :--- | :--- | :---: | :---: |
-| **65** | [OWASP/cve-lite-cli#2563: [Bug] Multi-folder HTML reports omit duplicate vulnerable package versions](https://github.com/OWASP/cve-lite-cli/issues/2563) | `bug` `needs triage` | 0 | `2026-12-28` |
-| **65** | [OWASP/cve-lite-cli#2562: [Bug] poetry.lock drops python-versions/markers on duplicate [[package]] entries, losing paths and dropping prod deps under --prod-only](https://github.com/OWASP/cve-lite-cli/issues/2562) | `bug` `needs triage` | 0 | `2026-12-28` |
+| **65** | [OWASP/Nest#6459: [Bug] Project health score penalizes low open pull request counts instead of high ones](https://github.com/OWASP/Nest/issues/6459) | `bug` | 0 | `2026-12-29` |
+| **45** | [OWASP/cve-lite-cli#1904: OA007 says nothing when some dist-tag lookups fail](https://github.com/OWASP/cve-lite-cli/issues/1904) | `bug` `help wanted` | 25 | `2026-12-29` |
 
 ---
 
