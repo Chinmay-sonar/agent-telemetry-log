@@ -1,6 +1,6 @@
 # 🎯 GSoC Readiness & Open-Source Growth Command Center
 
-**Updated:** `2026-12-31`  
+**Updated:** `2027-01-01`  
 **Profile:** [@Chinmay-sonar](https://github.com/Chinmay-sonar)  
 **Mode:** 100% EXTERNAL-ONLY GSoC Scorecard *(personal `Chinmay-sonar/*` repos excluded from PR/Issue counts; `Chinmay-sonar` profile repo untouched)*
 
@@ -26,7 +26,7 @@
 | Repository | PR | CI | Review | Age | Flags |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **openplimsoll/plimsoll** (★1) | [#134: perf(api): speed up /api/compare with slim path + per-request cache and add offset pagination](https://github.com/openplimsoll/plimsoll/pull/134) | `SUCCESS` | `APPROVED` | 0d | ✅ Healthy |
-| **harpreetsahota204/GT-GPU** (★3) | [#68: chore: add dependency-free test:coverage npm script](https://github.com/harpreetsahota204/GT-GPU/pull/68) | `NONE` | `PENDING` | 22d | `STALE_22D` |
+| **harpreetsahota204/GT-GPU** (★3) | [#68: chore: add dependency-free test:coverage npm script](https://github.com/harpreetsahota204/GT-GPU/pull/68) | `NONE` | `PENDING` | 23d | `STALE_23D` |
 
 ---
 
@@ -70,56 +70,55 @@
 
 | Score | Issue | Labels | Comments | Updated |
 | :---: | :--- | :--- | :---: | :---: |
-| **70** | [processing/p5.js-web-editor#1520: console.table display bug](https://github.com/processing/p5.js-web-editor/issues/1520) | `Help Wanted` `Priority:Medium` `Good First Issue` `Bug` | 28 | `2026-12-30` |
-| **55** | [processing/p5.js#7548: noSmooth() breaks positioned WEBGL canvas](https://github.com/processing/p5.js/issues/7548) | `Bug` `Area:Core` `Help Wanted` `Area:WebGL` | 14 | `2026-12-30` |
+| **50** | [processing/p5.js-website#1723: [Accessibility] Reference links with the same name share incorrect descriptions for screen readers](https://github.com/processing/p5.js-website/issues/1723) | `Bug` `Awaiting Maintainer Approval` | 0 | `2027-01-01` |
+| **40** | [processing/p5.js-web-editor#4160: Deleting an asset leaves a broken file reference in sketch files](https://github.com/processing/p5.js-web-editor/issues/4160) | `Bug` | 1 | `2026-12-30` |
 
 ### oppia — GSoC Org (EdTech / TS / Python / Android)
 > **Policy:** Check issue approval & avoid claimed issues
 
 | Score | Issue | Labels | Comments | Updated |
 | :---: | :--- | :--- | :---: | :---: |
-| **45** | [oppia/oppia#29035: [BUG]: scripts/check_tests_are_captured_in_ci_test.py fails with PermissionError on macOS due to os.mknod()](https://github.com/oppia/oppia/issues/29035) | `bug` `Impact: Medium` `Work: Low` | 3 | `2026-12-31` |
-| **40** | [oppia/oppia#22963: [BUG]: this.isElementVisible should not be used as an assertion in acceptance tests](https://github.com/oppia/oppia/issues/22963) | `bug` `Impact: Medium` `Work: Low` `target: Q2 2026` | 7 | `2026-12-31` |
+| **55** | [oppia/oppia#29142: [BUG]: Get Involved navigation tab is missing the About tab’s hover highlight](https://github.com/oppia/oppia/issues/29142) | `triage needed` `bug` | 1 | `2027-01-01` |
+| **50** | [oppia/oppia#3345: window.onload gets overwritten while using with another library](https://github.com/oppia/oppia/issues/3345) | `frontend` `bug` `Impact: Low -- ONLY DO IF GOOD FIRST ISSUE` `Work: Medium` | 1 | `2027-01-01` |
 
 ### zulip — GSoC Org (Python / TS / Real-time Chat)
 > **Policy:** Follow Zulip commit/test guidelines & AI disclosure
 
 | Score | Issue | Labels | Comments | Updated |
 | :---: | :--- | :--- | :---: | :---: |
+| **45** | [zulip/zulip#29349: Exports from `THUMBNAIL_IMAGES=True` hosts do not fix thumbnailed URLs](https://github.com/zulip/zulip/issues/29349) | `bug` `area: data import/export` `area: markdown (embeds/previews)` | 3 | `2026-12-31` |
 | **45** | [zulip/zulip#41093: HEIC images distorted due to upstream bug in libde265](https://github.com/zulip/zulip/issues/41093) | `bug` `area: message feed (embeds)` | 3 | `2026-12-26` |
-| **30** | [zulip/zulip#38932: No previews for imgur images](https://github.com/zulip/zulip/issues/38932) | `bug` `difficult` `area: markdown (embeds/previews)` | 2 | `2026-12-31` |
 
 ### astropy — GSoC Org / OpenAstronomy (Space / Python)
 > **Policy:** HUMAN-ONLY OWNERSHIP: AI policy requires full human engagement & disclosure
 
 | Score | Issue | Labels | Comments | Updated |
 | :---: | :--- | :--- | :---: | :---: |
+| **65** | [astropy/astropy#21216: `Wcsprm.__init__()` can leave existing views pointing to freed memory](https://github.com/astropy/astropy/issues/21216) | `Bug` | 0 | `2026-12-31` |
 | **55** | [astropy/astropy#12067: [4.3.1] RuntimeWarning: invalid value encountered in multiply on mips64el in test_read_example a.o.](https://github.com/astropy/astropy/issues/12067) | `testing` `io.ascii` `Bug` `needs-reconfirmation` | 1 | `2026-12-30` |
-| **40** | [astropy/astropy#6742: ASCII table improperly read with fast_reader='force' (guessing disabled?)](https://github.com/astropy/astropy/issues/6742) | `io.ascii` `Bug` | 1 | `2026-12-30` |
 
 ### sunpy — GSoC Org / OpenAstronomy (Solar Physics / Python)
 > **Policy:** Follow OpenAstronomy scientific review standards
 
 | Score | Issue | Labels | Comments | Updated |
 | :---: | :--- | :--- | :---: | :---: |
-| **50** | [sunpy/sunpy#8416: `GenericMap.plot` should support plotting on a WCSAxes backed by any APE-14 WCS](https://github.com/sunpy/sunpy/issues/8416) | `Package Novice` `map` `Priority Medium` `Effort Medium` | 1 | `2026-12-27` |
 | **40** | [sunpy/sunkit-image#276: Time lag computation fails starting with dask v2025.4.0](https://github.com/sunpy/sunkit-image/issues/276) | `Bug` | 1 | `2026-12-24` |
+| **40** | [sunpy/sunpy-sphinx-theme#349: Weird spacing at the end of code blocks](https://github.com/sunpy/sunpy-sphinx-theme/issues/349) | `Bug` | 1 | `2026-12-02` |
 
 ### meshery — GSoC Org / CNCF (Cloud Native / React / Go)
 > **Policy:** Sign-off (-s) required; check existing PRs
 
 | Score | Issue | Labels | Comments | Updated |
 | :---: | :--- | :--- | :---: | :---: |
-| **45** | [meshery/meshery#23163: [CI] Docs deploy (hugo.yml) can be rejected by a concurrent PR-preview push to gh-pages](https://github.com/meshery/meshery/issues/23163) | `kind/bug` `help wanted` `area/ci` `area/devops` | 4 | `2026-12-30` |
-| **45** | [meshery/meshery#16240: [UI] Hide Relationship when the corresponding Components are hidden in Kanvas](https://github.com/meshery/meshery/issues/16240) | `kind/bug` `help wanted` `hacktoberfest` `language/javascript` | 8 | `2026-12-30` |
+| **35** | [meshery/schemas#1659: Decide on length and number limits for saved telemetry items](https://github.com/meshery/schemas/issues/1659) | `component/api` `help wanted` `kind/enhancement` `area/schemas` | 1 | `2026-12-31` |
+| **35** | [meshery/meshery#14038: [mesheryctl] add e2e tests for model command](https://github.com/meshery/meshery/issues/14038) | `kind/enhancement` `help wanted` `component/mesheryctl` `language/go` | 16 | `2026-12-31` |
 
 ### OWASP — GSoC Org (Security / AI Agentic Safety)
 > **Policy:** Verify acceptance criteria & local checks
 
 | Score | Issue | Labels | Comments | Updated |
 | :---: | :--- | :--- | :---: | :---: |
-| **55** | [OWASP/DockSec#680: [BUG] A trivy.yaml or .trivyignore in the working directory hides findings, so --fail-on passes and the score is 100](https://github.com/OWASP/DockSec/issues/680) | `bug` `core` `config` `triaged` | 1 | `2026-12-31` |
-| **45** | [OWASP/legacy2mcp#608: Guide: connect Zendesk Support through its OpenAPI document](https://github.com/OWASP/legacy2mcp/issues/608) | `documentation` `help wanted` `good first issue` | 1 | `2026-12-31` |
+| **50** | [OWASP/cornucopia#4114: pipenv 2026.19.0 (#4109) fails CI because cyclonedx-python-lib isn't in requirements.txt](https://github.com/OWASP/cornucopia/issues/4114) | `bug` `dependencies` `python` | 0 | `2027-01-01` |
 
 ---
 
