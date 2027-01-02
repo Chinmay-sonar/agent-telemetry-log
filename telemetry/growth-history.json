@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-02",
+    "followers": 1,
+    "totalStars": 7,
+    "totalForks": 1,
+    "externalMerged": 2,
+    "externalOpen": 1,
+    "externalIssuesTotal": 1,
+    "externalMergeRatePct": 100,
+    "externalOrgs": 2,
+    "externalPrs30d": 3,
+    "externalMerged30d": 2,
+    "externalIssues30d": 1
+  },
+  {
     "date": "2027-01-01",
     "followers": 1,
     "totalStars": 7,
